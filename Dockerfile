@@ -1,4 +1,4 @@
-FROM ubuntu:noble@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+FROM ubuntu:noble@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb
 
 RUN apt update \
   && apt install -y \
